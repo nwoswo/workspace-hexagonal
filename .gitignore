@@ -1,0 +1,179 @@
+# Workspace-level .gitignore for Java projects
+# This file applies to the entire workspace containing multiple Java projects
+
+### IDE and Editor Files ###
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Visual Studio Code
+.vscode/
+.history/
+.ionide
+
+# NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+
+### Java ###
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### Gradle ###
+.gradle/
+**/build/
+!src/**/build/
+gradle-app.setting
+.gradletasknamecache
+*.hprof
+
+# Avoid ignoring Gradle wrapper files
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+### Docker ###
+# Docker build artifacts
+.dockerignore
+docker-compose.override.yml
+
+### Kubernetes ###
+# Kubernetes secrets and configs that might contain sensitive data
+*-secret.yml
+*-secret.yaml
+*-config.yml
+*-config.yaml
+
+### Database ###
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+### OS Generated Files ###
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Temporary Files ###
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+### Logs ###
+# Application logs
+logs/
+*.log
+*.out
+
+### Environment Files ###
+# Environment variables and secrets
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+
+### Backup Files ###
+# Backup files
+*.bak
+*.backup
+*.old
+
+### Node.js (if any frontend components) ###
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+### Python (if any scripts) ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+### Workspace-specific ###
+# Workspace configuration files that might contain local paths
+.workspace/
+workspace-settings.json
+
+# Local development files
+local/
+dev/
+development/
+
+# IDE workspace files
+*.code-workspace
