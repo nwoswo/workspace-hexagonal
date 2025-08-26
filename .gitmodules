@@ -1,3 +1,6 @@
 [submodule "food-ordering-system"]
 	path = food-ordering-system
 	url = https://github.com/nwoswo/food-ordering-system.git
+[submodule "food-ordering-systemv2"]
+	path = food-ordering-systemv2
+	url = https://github.com/nwoswo/food-ordering-systemv2.git
